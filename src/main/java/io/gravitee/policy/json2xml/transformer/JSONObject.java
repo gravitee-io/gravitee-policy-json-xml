@@ -210,6 +210,9 @@ public class JSONObject {
                 case '}':
                     x.decrementObjectDepth();
                     return;
+                case '{':
+                case '[':
+                    throw x.syntaxError("A JSONObject key must be a string");
                 default:
                     x.back();
                     key = x.nextValue().toString();

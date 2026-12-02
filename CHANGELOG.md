@@ -1,3 +1,10 @@
+## [4.0.1](https://github.com/gravitee-io/gravitee-policy-json-xml/compare/4.0.0...4.0.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **json:** reject objects and arrays used as keys ([43f96c9](https://github.com/gravitee-io/gravitee-policy-json-xml/commit/43f96c9f4fa0174229450805476182273273a34c))
+
 # [4.0.0](https://github.com/gravitee-io/gravitee-policy-json-xml/compare/3.0.3...4.0.0) (2026-09-24)
 
 
